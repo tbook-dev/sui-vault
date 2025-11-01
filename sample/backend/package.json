@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "module": "src/server.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@mysten/bcs": "^1.9.0",
+    "@noble/ed25519": "^3.0.0",
+    "@noble/hashes": "^2.0.1"
+  }
+}
